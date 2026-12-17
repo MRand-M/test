@@ -95,8 +95,8 @@ function isAllowedHost(hostname) {
         return true;
     }
 
-
     return false;
+}
 
 /*
 ==========================================================
