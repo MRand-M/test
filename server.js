@@ -75,9 +75,9 @@ function isAllowedHost(hostname) {
     }
 
     if (
-        hostname === "org" ||
+        hostname === "ehgt.org" ||
         hostname.endsWith(
-            ".org"
+            ".ehgt.org"
         )
     ) {
         return true;
