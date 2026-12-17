@@ -43,15 +43,60 @@ const TARGET_HOST =
 
 TARGET 本身
 TARGET 子域名
-*.warthunder.com
-*.encyclopedia.warthunder.com
-cdn-live.warthunder.com
 ==========================================================
 */
 
 function isAllowedHost(hostname) {
-    return true;
-}
+    hostname =
+        hostname.toLowerCase();
+
+
+    /*
+    TARGET 本身
+    */
+
+    if (
+        hostname === TARGET_HOST
+    ) {
+        return true;
+    }
+
+
+    /*
+    TARGET 子域名
+    */
+
+    if (
+        hostname.endsWith(
+            "." + TARGET_HOST
+        )
+    ) {
+        return true;
+    }
+
+    if (
+        hostname === "org" ||
+        hostname.endsWith(
+            ".org"
+        )
+    ) {
+        return true;
+    }
+
+
+    if (
+        hostname ===
+            "hath.network" ||
+
+        hostname.endsWith(
+            ".hath.network"
+        )
+    ) {
+        return true;
+    }
+
+
+    return false;
 
 /*
 ==========================================================
